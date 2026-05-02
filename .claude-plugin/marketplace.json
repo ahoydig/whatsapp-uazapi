@@ -1,0 +1,21 @@
+{
+  "name": "whatsapp-uazapi-marketplace",
+  "owner": {
+    "name": "Flávio Rafael Montenegro",
+    "url": "https://github.com/ahoydig"
+  },
+  "metadata": {
+    "description": "WhatsApp UAZAPI — painel pessoal de WhatsApp via UAZAPI direto no Claude Code",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "whatsapp-uazapi",
+      "source": "./plugins/whatsapp-uazapi",
+      "description": "Painel pessoal de WhatsApp via UAZAPI no Claude Code. Enviar/ler/agendar mensagens, gerenciar grupos, etiquetas, campanhas e quick replies em linguagem natural. Multi-instância. Setup interativo. Inclui skill técnica completa de UAZAPI (~134 endpoints).",
+      "version": "0.1.0",
+      "category": "communication",
+      "keywords": ["whatsapp", "uazapi", "messaging", "automation", "pt-br"]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+*.log
+.DS_Store
+node_modules/
+.env
+.env.local
+__pycache__/
+*.pyc
+
+# Local config (criado pelo /whatsapp-setup; nunca comitar)
+plugins/whatsapp-uazapi/skills/whatsapp/config.yaml

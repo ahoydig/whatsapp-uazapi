@@ -1,0 +1,32 @@
+# whatsapp-uazapi · config.example.yaml
+#
+# Copie este arquivo pra config.yaml (mesmo diretório) e preencha,
+# OU rode /whatsapp-setup pra um fluxo guiado.
+#
+# IMPORTANTE: tokens NÃO ficam aqui. O campo `token_env` aponta pra
+# uma variável de ambiente que você exporta no seu shell rc:
+#
+#   export UAZAPI_TOKEN_PESSOAL="seu-token-aqui"
+
+default_instance: pessoal
+
+instances:
+  pessoal:
+    name: "Pessoal"                            # rótulo livre (mostrado em mensagens)
+    url: https://your-host.uazapi.com          # URL base da sua instância UAZAPI
+    token_env: UAZAPI_TOKEN_PESSOAL            # nome da env var (não o valor)
+    number: "5511999999999"                    # número conectado, formato internacional sem +
+
+  # Adicione quantas instâncias quiser:
+  # time:
+  #   name: "Time"
+  #   url: https://your-host.uazapi.com
+  #   token_env: UAZAPI_TOKEN_TIME
+  #   number: "5511988888888"
+
+behavior:
+  confirm_destructive: true    # confirma antes de deletar/bloquear/sair de grupo
+  confirm_send: false          # NÃO confirma antes de enviar (modo confiança total)
+  confirm_read: false          # NÃO confirma antes de ler/listar
+  humanize_generated: true     # se skill humanizer estiver instalada, passa textos gerados por ela
+  humanize_dictated: false     # textos ditados literalmente passam sem humanizar
